@@ -1,16 +1,12 @@
-# setup
-
-## geth
-
-#### macOS
+# setup geth on macOS
 
 ```sh
 brew install golang geth
 ```
 
-#### CentOS
+# setup geth on CentOS
 
-##### golang
+### golang
 
 * 3rdパーティ？[go-repo.io](http://go-repo.io/)のrepoを追加してrpmをyumでインストール
 * go界隈の土地勘がないので正当な方法か不明
@@ -22,7 +18,7 @@ curl -s https://mirror.go-repo.io/centos/go-repo.repo | tee /etc/yum.repos.d/go-
 yum install golang
 ```
 
-##### go-ethereum (geth)
+### geth (go-ethereum)
 
 ###### `/usr/local`にインストールする場合
 
