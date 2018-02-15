@@ -9,7 +9,7 @@ mkdir $DATA_DIR
 cat << EOF > $DATA_DIR/genesis.json
 {
   "config": {
-    "chainId": 20180215,
+    "chainId": 9545,
     "homesteadBlock": 0,
     "eip155Block": 0,
     "eip158Block": 0
