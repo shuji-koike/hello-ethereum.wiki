@@ -27,7 +27,7 @@ EOF
 
 geth --datadir=$DATA_DIR account new
 geth --datadir=$DATA_DIR init $DATA_DIR/genesis.json
-geth --datadir=$DATA_DIR --nodiscover --rpc --mine
+geth --datadir=$DATA_DIR --nodiscover --rpc --mine --minerthreads=1
 geth --datadir=$DATA_DIR attach
 ```
 
