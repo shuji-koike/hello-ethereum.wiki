@@ -1,4 +1,4 @@
-```
+```shell
 DATA_DIR=~/Library/Ethereum/devnet
 # rm -rf $DATA_DIR/geth
 
