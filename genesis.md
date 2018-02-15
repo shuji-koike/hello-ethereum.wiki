@@ -4,7 +4,7 @@ DATA_DIR=/root/.ethereum/devnet
 DATA_DIR=/mnt/data/ethereum/devnet
 
 # rm -rf $DATA_DIR/geth
-mkdir $DATA_DIR/geth
+mkdir $DATA_DIR
 
 cat << EOF > $DATA_DIR/genesis.json
 {
