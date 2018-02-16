@@ -26,6 +26,7 @@ cat << EOF > $DATA_DIR/genesis.json
 }
 EOF
 
+yes | geth --datadir=$DATA_DIR removedb
 geth --datadir=$DATA_DIR account new
 geth --datadir=$DATA_DIR init $DATA_DIR/genesis.json
 geth --datadir=$DATA_DIR --nodiscover --rpc --mine --minerthreads=1
