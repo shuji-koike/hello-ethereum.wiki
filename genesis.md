@@ -29,7 +29,8 @@ EOF
 yes | geth --datadir=$DATA_DIR removedb
 geth --datadir=$DATA_DIR account new
 geth --datadir=$DATA_DIR init $DATA_DIR/genesis.json
-geth --datadir=$DATA_DIR --nodiscover --rpc --mine --minerthreads=1
+geth --datadir=$DATA_DIR --rpc --rpcport 9545 --rpcvhosts "*" --networkid 9545 --nodiscover --mine --minerthreads=1
+geth --datadir=$DATA_DIR --rpc --rpcport 9545 --rpcvhosts "*" --networkid 9545 --dev
 geth --datadir=$DATA_DIR attach
 ```
 
