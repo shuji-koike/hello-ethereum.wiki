@@ -42,4 +42,5 @@ geth --datadir=$DATA_DIR attach
 miner.start()
 miner.stop()
 eth.getBalance(eth.coinbase)
+eth.sendTransaction({from: eth.accounts[0], to: eth.accounts[0], value: 1});
 ```
