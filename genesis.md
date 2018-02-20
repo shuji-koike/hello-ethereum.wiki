@@ -39,6 +39,7 @@ geth --datadir=$DATA_DIR attach
 ```
 
 ```js
+personal.unlockAccount(eth.accounts[0], "")
 miner.start()
 miner.stop()
 eth.getBalance(eth.coinbase)
