@@ -26,11 +26,11 @@ cat << EOF > $DATA_DIR/genesis.json
 }
 EOF
 
-yes | geth --datadir=$DATA_DIR removedb
-geth --datadir=$DATA_DIR account new
-geth --datadir=$DATA_DIR init $DATA_DIR/genesis.json
-geth --datadir=$DATA_DIR --rpc --rpcapi "web3,db,eth,net,personal,admmin" --rpcport 9545 --rpcvhosts "*" --networkid 9545 --nodiscover --mine --minerthreads=1
-geth --datadir=$DATA_DIR --rpc --rpcapi "web3,db,eth,net,personal,admmin" --rpcport 9545 --rpcvhosts "*" --networkid 9545 --nodiscover --dev
+yes | geth --datadir $DATA_DIR removedb
+geth --datadir $DATA_DIR account new
+geth --datadir $DATA_DIR init $DATA_DIR/genesis.json
+geth --datadir $DATA_DIR --rpc --rpcapi "web3,db,eth,net,personal,admmin" --rpcport 9545 --rpcvhosts "*" --networkid 9545 --nodiscover --mine --minerthreads 1
+geth --datadir $DATA_DIR --rpc --rpcapi "web3,db,eth,net,personal,admmin" --rpcport 9545 --rpcvhosts "*" --networkid 9545 --nodiscover --dev
 geth --datadir=$DATA_DIR attach
 ```
 
